@@ -1,0 +1,9 @@
+{
+  "name": "earthlink-app",
+  "version": "0.1.0",
+  "description": "Global SOS & Offline Translator — Save lives, no internet needed. Free. Forever.",
+  "scripts": {
+    "start": "react-native start"
+  },
+  "license": "MIT"
+}
